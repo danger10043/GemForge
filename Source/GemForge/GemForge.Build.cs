@@ -10,7 +10,7 @@ public class GemForge : ModuleRules
 	
 		PublicDependencyModuleNames.AddRange(new string[]
 		{
-			"Core", "CoreUObject", "Engine", "InputCore", "GameplayAbilities", "GameplayTags"
+			"Core", "CoreUObject", "Engine", "InputCore", "GameplayAbilities", "GameplayTags", "Niagara"
 		});
 
 		PrivateDependencyModuleNames.AddRange(new string[] {  });
